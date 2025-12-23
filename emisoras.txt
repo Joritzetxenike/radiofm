@@ -1,0 +1,4 @@
+Rock FM|http://rockfm-cope.flumotion.com/rockfm.mp3
+Los 40|https://25543.live.streamtheworld.com/LOS40AAC.aac
+Cadena SER|https://25523.live.streamtheworld.com/CADENASERAAC.aac
+Europa FM|https://icecast.unitedradio.it/EuropaFM.mp3
